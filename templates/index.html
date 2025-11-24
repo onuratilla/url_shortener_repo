@@ -1,0 +1,15 @@
+
+<!DOCTYPE html>
+<html>
+<head><title>URL Kısaltıcı</title></head>
+<body>
+    <h1>URL Kısaltıcı</h1>
+    <form method="POST">
+        <input name="url" placeholder="URL girin" style="width:300px">
+        <button type="submit">Kısalt</button>
+    </form>
+    {% if short %}
+        <p>Kısa URL kodunuz: <b>{{ short }}</b></p>
+    {% endif %}
+</body>
+</html>
